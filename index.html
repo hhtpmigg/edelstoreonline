@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EDELSTORE - Perfumes, relojes y moda.">
+  <title>EDELSTORE | Estilo que destaca</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <a href="#inicio" class="logo">EDEL<span>STORE</span> ✧</a>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#pedido">Mi pedido</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+  <p class="eyebrow">ESTILO · ELEGANCIA · DISTINCIÓN</p>
+
+  <h1>ESTILO QUE<br><span>DESTACA.</span></h1>
+
+  <p class="hero-description">
+    Descubrí una selección de productos pensados para destacar.
+    Elegancia y estilo en cada detalle.
+  </p>
+
+  <a href="#productos" class="hero-button">
+    EXPLORAR COLECCIÓN →
+  </a>
+
+  <div class="hero-decoration">E</div>
+</section>
+
+<section class="products-section" id="productos">
+
+  <div class="section-heading">
+    <p class="eyebrow">NUESTRA SELECCIÓN</p>
+    <h2>Productos destacados</h2>
+    <p>Encontrá tu próximo favorito.</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter active" data-filter="todos">Todos</button>
+    <button class="filter" data-filter="perfumes">Perfumes</button>
+    <button class="filter" data-filter="relojes">Relojes</button>
+    <button class="filter" data-filter="ropa">Conjuntos</button>
+  </div>
+
+  <div class="product-grid">
+
+    <!-- PERFUMES -->
+
+    <article class="product-card" data-category="perfumes">
+      <div class="product-image">
+        <img src="imagenes/JPG.jpeg" alt="Jean Paul Gaultier">
+      </div>
+
+      <div class="product-info">
+        <span class="category">PERFUMES</span>
+        <h3>Jean Paul Gaultier</h3>
+        <p class="product-description">
+          Una fragancia que deja huella.
+        </p>
+
+        <div class="product-bottom">
+          <span class="price">Gs. 230.000</span>
+          <button class="add-button" data-name="Jean Paul Gaultier" data-price="230000">+</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- RELOJES -->
+
+    <article class="product-card" data-category="relojes">
+      <div class="product-image">
+        <img src="imagenes/RelojesQuartz.jpeg" alt="Relojes Quartz">
+      </div>
+
+      <div class="product-info">
+        <span class="category">RELOJES</span>
+        <h3>Quartz Watches</h3>
+        <p class="product-description">
+          Elegancia y estilo para cada ocasión.
+        </p>
+
+        <div class="product-bottom">
+          <span class="price">Gs. 70.000</span>
+          <button class="add-button" data-name="Reloj Quartz" data-price="70000">+</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ZARA WOMEN -->
+
+    <article class="product-card" data-category="ropa">
+      <div class="product-image">
+        <img src="imagenes/ConjuntoZaraW.jpeg" alt="Conjunto Zara">
+      </div>
+
+      <div class="product-info">
+        <span class="category">MODA</span>
+        <h3>Conjunto Zara</h3>
+        <p class="product-description">
+          Diseño moderno, comodidad y sofisticación.
+        </p>
+
+        <div class="product-bottom">
+          <span class="price">Gs. 200.000</span>
+          <button class="add-button" data-name="Conjunto Zara W" data-price="200000">+</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ZARA BLACK -->
+
+    <article class="product-card" data-category="ropa">
+      <div class="product-image">
+        <img src="imagenes/ConjuntoZaraB.jpeg" alt="Conjunto Zara">
+      </div>
+
+      <div class="product-info">
+        <span class="category">MODA</span>
+        <h3>Conjunto Zara</h3>
+        <p class="product-description">
+          Un look casual con un toque elegante.
+        </p>
+
+        <div class="product-bottom">
+          <span class="price">Gs. 200.000</span>
+          <button class="add-button" data-name="Conjunto Zara B" data-price="200000">+</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- CARRITO -->
+
+<section class="cart-section" id="pedido">
+
+  <div class="section-heading">
+    <p class="eyebrow">TU SELECCIÓN</p>
+    <h2>Mi pedido</h2>
+    <p>Agregá tus productos y prepará tu pedido.</p>
+  </div>
+
+  <div id="cart-items" class="cart-items">
+    <p class="empty-cart">Todavía no agregaste productos.</p>
+  </div>
+
+  <div class="cart-total">
+    <span>Total</span>
+    <strong id="cart-total">Gs. 0</strong>
+  </div>
+
+  <button id="checkout" class="checkout-button" disabled>
+    REALIZAR PEDIDO POR WHATSAPP →
+  </button>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section class="contact-section" id="contacto">
+  <p class="eyebrow">ESTAMOS PARA VOS</p>
+
+  <h2>¿Buscás algo especial?</h2>
+
+  <p>Consultanos por disponibilidad y más información.</p>
+
+  <a href="https://wa.me/595994917577"
+     target="_blank"
+     rel="noopener"
+     class="contact-button">
+    CONTACTAR POR WHATSAPP
+  </a>
+</section>
+
+</main>
+
+<footer>
+  <a href="#inicio" class="logo">EDEL<span>STORE</span> ✧</a>
+  <p>Estilo que destaca.</p>
+  <p class="copyright">© EDELSTORE. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+const cart = [];
+
+const formatPrice = price =>
+  'Gs. ' + price.toLocaleString('es-PY');
+
+// FILTROS
+
+document.querySelectorAll('.filter').forEach(button => {
+  button.addEventListener('click', () => {
+
+    document.querySelector('.filter.active')
+      .classList.remove('active');
+
+    button.classList.add('active');
+
+    const category = button.dataset.filter;
+
+    document.querySelectorAll('.product-card').forEach(card => {
+      card.style.display =
+        category === 'todos' ||
+        card.dataset.category === category
+          ? ''
+          : 'none';
+    });
+
+  });
+});
+
+// AGREGAR PRODUCTOS
+
+document.querySelectorAll('.add-button').forEach(button => {
+
+  button.addEventListener('click', () => {
+
+    const name = button.dataset.name;
+    const price = Number(button.dataset.price);
+
+    const existing = cart.find(item => item.name === name);
+
+    if (existing) {
+      existing.quantity++;
+    } else {
+      cart.push({
+        name,
+        price,
+        quantity: 1
+      });
+    }
+
+    renderCart();
+  });
+
+});
+
+// MOSTRAR CARRITO
+
+function renderCart() {
+
+  const container = document.getElementById('cart-items');
+  const totalElement = document.getElementById('cart-total');
+  const checkout = document.getElementById('checkout');
+
+  container.innerHTML = '';
+
+  let total = 0;
+
+  if (cart.length === 0) {
+    container.innerHTML =
+      '<p class="empty-cart">Todavía no agregaste productos.</p>';
+  }
+
+  cart.forEach((item, index) => {
+
+    total += item.price * item.quantity;
+
+    const row = document.createElement('div');
+    row.className = 'cart-row';
+
+    const details = document.createElement('div');
+    details.className = 'cart-details';
+
+    const name = document.createElement('strong');
+    name.textContent = item.name;
+
+    const price = document.createElement('span');
+    price.textContent = formatPrice(item.price) + ' c/u';
+
+    details.append(name, price);
+
+    const controls = document.createElement('div');
+    controls.className = 'cart-controls';
+
+    const minus = document.createElement('button');
+    minus.textContent = '−';
+    minus.onclick = () => {
+      item.quantity--;
+
+      if (item.quantity <= 0) {
+        cart.splice(index, 1);
+      }
+
+      renderCart();
+    };
+
+    const quantity = document.createElement('span');
+    quantity.textContent = item.quantity;
+
+    const plus = document.createElement('button');
+    plus.textContent = '+';
+    plus.onclick = () => {
+      item.quantity++;
+      renderCart();
+    };
+
+    const remove = document.createElement('button');
+    remove.textContent = '×';
+    remove.className = 'remove-button';
+    remove.onclick = () => {
+      cart.splice(index, 1);
+      renderCart();
+    };
+
+    controls.append(minus, quantity, plus, remove);
+    row.append(details, controls);
+    container.append(row);
+
+  });
+
+  totalElement.textContent = formatPrice(total);
+  checkout.disabled = cart.length === 0;
+
+}
+
+// ENVIAR PEDIDO A WHATSAPP
+
+document.getElementById('checkout').addEventListener('click', () => {
+
+  if (cart.length === 0) return;
+
+  let message =
+    '¡Hola! Quiero realizar el siguiente pedido en EDELSTORE:\n\n';
+
+  cart.forEach(item => {
+    message +=
+      `• ${item.name} x${item.quantity} - ${formatPrice(item.price * item.quantity)}\n`;
+  });
+
+  const total = cart.reduce(
+    (sum, item) => sum + item.price * item.quantity,
+    0
+  );
+
+  message += `\nTOTAL: ${formatPrice(total)}`;
+  message += '\n\n¿Podrían confirmarme la disponibilidad?';
+
+  window.open(
+    'https://wa.me/595994917577?text=' + encodeURIComponent(message),
+    '_blank'
+  );
+
+});
+
+</script>
+
+</body>
+</html>
